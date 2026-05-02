@@ -1,6 +1,6 @@
 ### Olá! meu nome é Roberth!👋 Bem Vindo(a) ao Meu Perfil GitHub!
 
-- 🌱 Estudando front-end
+- 🌱 Estudando Inteligência Artificial
 - 📫 e-mail para contato: roberthnunes64@gmail.com
 
 ##
