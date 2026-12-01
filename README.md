@@ -12,16 +12,6 @@
   <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,git,github&theme=dark" alt="Tecnologias" />
 </p>
 
-## 📊 GitHub Stats
+<h3> 📚 Github Stats: <br></h3>
 
-<p align="center">
-  <img height="160" alt="Estatísticas do GitHub de 002y"
-    src="https://github-readme-stats.vercel.app/api?username=002y&show_icons=true&theme=dark&hide_border=true" />
-  <img height="160" alt="Linguagens mais usadas por 002y"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=002y&layout=compact&theme=dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img alt="Streak do GitHub de 002y"
-    src="https://streak-stats.demolab.com?user=002y&theme=dark&hide_border=true" />
-</p>
+[![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=002y&layout=compact&theme=dark)](https://github.com/002y)
