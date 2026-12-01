@@ -12,6 +12,18 @@
   <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,git,github&theme=dark" alt="Tecnologias" />
 </p>
 
-<h3> 📚 Github Stats: <br></h3>
+<h3> 📚 Github Stats </h3>
 
-[![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=002y&layout=compact&theme=dark)](https://github.com/002y)
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/002y">
+        <img alt="Linguagens mais utilizadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=002y&layout=compact&theme=dark" />
+      </a>
+    </td>
+    <td valign="middle">
+      Engenharia Física na UFVJM<br>
+      Foco em Inteligência Artificial<br> 
+    </td>
+  </tr>
+</table>
