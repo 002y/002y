@@ -9,7 +9,7 @@
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,git,github&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,arduino,html,css,js,ts,react,git,github&theme=dark" alt="Tecnologias" />
 </p>
 
 <h3 align="center"> 📚 Github Stats </h3>
