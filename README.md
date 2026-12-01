@@ -14,7 +14,7 @@
 
 <h3> 📚 Github Stats </h3>
 
-<table>
+<table display="center">
   <tr>
     <td>
       <a href="https://github.com/002y">
