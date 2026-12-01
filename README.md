@@ -1,23 +1,27 @@
-### Olá! meu nome é Roberth!👋 Bem Vindo(a) ao Meu Perfil GitHub!
+<h1 align="center">Olá! meu nome é Roberth! 👋</h1>
+<h3 align="center">Bem Vindo(a) ao Meu Perfil GitHub!</h3>
 
 - 🌱 Estudando Inteligência Artificial
-- 📫 e-mail para contato: roberthnunes64@gmail.com
+- 📫 e-mail para contato: [roberthnunes64@gmail.com](mailto:roberthnunes64@gmail.com)
 
-##
- 
-<h3> 📚 Github Stats: <br></h3>
+---
 
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=002y&show_icons=true&theme=dark" alt="Anurag's GitHub stats" height="160px" />
+## 🛠️ Tecnologias
 
-[![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=002y&layout=compact&theme=dark)](https://github.com/002y)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,git,github&theme=dark" alt="Tecnologias" />
+</p>
 
-<br>
+## 📊 GitHub Stats
 
-<div align="center" style="display: inline_block">
-  <img align="center" alt="PYTHON" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>        
-  <img align="center" alt="HTML5" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img align="center" alt="CSS3" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img align="center" alt="JS" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img align="center" alt="JS" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-  <img align="center" alt="JS" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-</div>
+<p align="center">
+  <img height="160" alt="Estatísticas do GitHub de 002y"
+    src="https://github-readme-stats.vercel.app/api?username=002y&show_icons=true&theme=dark&hide_border=true" />
+  <img height="160" alt="Linguagens mais usadas por 002y"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=002y&layout=compact&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img alt="Streak do GitHub de 002y"
+    src="https://streak-stats.demolab.com?user=002y&theme=dark&hide_border=true" />
+</p>
